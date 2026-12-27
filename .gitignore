@@ -27,3 +27,6 @@ Thumbs.db
 
 # Uploaded user files
 backend/uploads/
+
+# Database backups
+*.sql
